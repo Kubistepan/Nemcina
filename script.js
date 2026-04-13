@@ -307,6 +307,8 @@ function backToMenu() {
     document.querySelector('.quiz-mode-section').style.display = 'block';
     document.getElementById('quiz-footer').style.display = 'none';
     
+    updateAvailableItems();
+
     const contentArea = document.getElementById('quiz-content');
     contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
 }
