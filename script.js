@@ -1,6 +1,8 @@
 // Global state
 let vocabularyData = [];
 let filteredVocabulary = [];
+let questionQueue = [];
+let wrongItems = [];
 let currentQuestion = null;
 let quizActive = false;
 let correctAnswers = 0;
@@ -8,6 +10,15 @@ let totalQuestions = 0;
 let currentMode = 'cs-to-de'; // Czech to German or German to Czech
 let currentQuestionType = 'translation'; // translation or plural
 let quizHistory = [];
+
+// Shuffle array using Fisher-Yates algorithm
+function shuffleArray(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+}
 
 // Load vocabulary data
 async function loadVocabulary() {
@@ -58,44 +69,39 @@ function filterVocabulary() {
 
 // Update the count of available items
 function updateAvailableItems() {
-    const filteredCount = filterVocabulary().length;
-    document.getElementById('available-items').textContent = `Dostupná slovíčka: ${filteredCount}`;
+    if (quizActive) {
+        document.getElementById('available-items').textContent = `Zbývající slovíčka: ${questionQueue.length}`;
+    } else {
+        const filteredCount = filterVocabulary().length;
+        document.getElementById('available-items').textContent = `Dostupná slovíčka: ${filteredCount}`;
+    }
 }
 
-// Generate a random question
+// Generate the next question from the quiz queue
 function generateQuestion() {
-    if (filteredVocabulary.length === 0) {
-        showMessage('Žádná slovíčka nejsou k dispozici! Změňte filtry.', 'error');
+    if (questionQueue.length === 0) {
         return null;
     }
 
-    // Check if we should generate plural question
+    const item = questionQueue.shift();
     const includePlural = document.getElementById('include-plural').checked;
-    const shouldAskPlural = includePlural && Math.random() < 0.2 && filteredVocabulary.some(v => v.slovni_druh === 'podstatné jméno' && v.mnozne_cislo);
+    const shouldAskPlural = includePlural && Math.random() < 0.2 && item.slovni_druh === 'podstatné jméno' && item.mnozne_cislo;
 
     if (shouldAskPlural) {
-        // Get a random noun with plural
-        const nouns = filteredVocabulary.filter(v => v.slovni_druh === 'podstatné jméno' && v.mnozne_cislo);
-        if (nouns.length > 0) {
-            currentQuestionType = 'plural';
-            const item = nouns[Math.floor(Math.random() * nouns.length)];
-            return {
-                type: 'plural',
-                item: item,
-                correctAnswer: item.mnozne_cislo.split(';')[0].trim(), // Take first form if multiple
-                prompt: `Nominativ plural od: "${item.rod} ${item.nemecky}"`,
-                explanation: `Jednotné číslo: ${item.rod} ${item.nemecky}`
-            };
-        }
+        currentQuestionType = 'plural';
+        return {
+            type: 'plural',
+            item: item,
+            correctAnswer: item.mnozne_cislo.split(/\s*[;\/]\s*/)[0].trim(), // Take first form if multiple
+            prompt: `Nominativ plural od: "${item.rod} ${item.nemecky}"`,
+            explanation: `Jednotné číslo: ${item.rod} ${item.nemecky}`
+        };
     }
 
-    // Generate regular translation question
     currentQuestionType = 'translation';
-    const item = filteredVocabulary[Math.floor(Math.random() * filteredVocabulary.length)];
-    
+    const germanWord = item.slovni_druh === 'podstatné jméno' ? `${item.rod} ${item.nemecky}` : item.nemecky;
+
     if (currentMode === 'cs-to-de') {
-        // Czech to German
-        const germanWord = item.slovni_druh === 'podstatné jméno' ? `${item.rod} ${item.nemecky}` : item.nemecky;
         return {
             type: 'translation',
             item: item,
@@ -105,8 +111,6 @@ function generateQuestion() {
             explanation: `${item.cesky} = ${germanWord}`
         };
     } else {
-        // German to Czech
-        const germanWord = item.slovni_druh === 'podstatné jméno' ? `${item.rod} ${item.nemecky}` : item.nemecky;
         return {
             type: 'translation',
             item: item,
@@ -212,8 +216,18 @@ function submitAnswer() {
     
     if (isCorrect) {
         correctAnswers++;
+    } else {
+        wrongItems.push(currentQuestion.item);
     }
     totalQuestions++;
+
+    updateAvailableItems();
+    updateScoreDisplay();
+
+    if (questionQueue.length === 0) {
+        endQuiz();
+        return;
+    }
 
     const feedbackArea = document.getElementById('feedback-area');
     const feedbackClass = isCorrect ? 'feedback-correct' : 'feedback-incorrect';
@@ -236,21 +250,20 @@ function submitAnswer() {
     feedbackArea.innerHTML = feedbackHtml;
     const nextBtn = document.getElementById('next-btn');
     nextBtn.addEventListener('click', nextQuestion);
-    nextBtn.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') nextQuestion();
-    });
     nextBtn.focus();
     
     // Disable input after answering
     document.getElementById('answer-input').disabled = true;
     document.getElementById('submit-btn').disabled = true;
-
-    // Update score display
-    updateScoreDisplay();
 }
 
 // Move to next question
 function nextQuestion() {
+    if (questionQueue.length === 0) {
+        endQuiz();
+        return;
+    }
+
     currentQuestion = generateQuestion();
     if (currentQuestion) {
         displayQuestion(currentQuestion);
@@ -259,11 +272,14 @@ function nextQuestion() {
 
 // Start the quiz
 function startQuiz() {
-    if (filterVocabulary().length === 0) {
+    const filtered = filterVocabulary();
+    if (filtered.length === 0) {
         showMessage('Žádná slovíčka nejsou k dispozici! Změňte filtry.', 'error');
         return;
     }
 
+    questionQueue = shuffleArray([...filtered]);
+    wrongItems = [];
     quizActive = true;
     correctAnswers = 0;
     totalQuestions = 0;
@@ -273,6 +289,7 @@ function startQuiz() {
     document.querySelector('.quiz-mode-section').style.display = 'none';
     document.getElementById('quiz-footer').style.display = 'block';
 
+    updateAvailableItems();
     currentQuestion = generateQuestion();
     displayQuestion(currentQuestion);
     updateScoreDisplay();
@@ -283,6 +300,8 @@ function backToMenu() {
     quizActive = false;
     correctAnswers = 0;
     totalQuestions = 0;
+    questionQueue = [];
+    wrongItems = [];
     
     document.querySelector('.filters-section').style.display = 'block';
     document.querySelector('.quiz-mode-section').style.display = 'block';
@@ -290,7 +309,6 @@ function backToMenu() {
     
     const contentArea = document.getElementById('quiz-content');
     contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
-    document.getElementById('start-button').addEventListener('click', startQuiz);
 }
 
 // End the quiz
@@ -319,7 +337,6 @@ function endQuiz() {
 
     document.getElementById('restart-button').addEventListener('click', () => {
         contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
-        document.getElementById('start-button').addEventListener('click', startQuiz);
     });
 }
 
