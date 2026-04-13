@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procvičování Němčiny - Slovíčka</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇩🇪 Procvičování Němčiny - Slovíčka</h1>
+        </header>
+
+        <main>
+            <!-- Filters Section -->
+            <section class="filters-section">
+                <h2>Nastavení Kvízu</h2>
+                
+                <div class="filter-group">
+                    <label for="lesson-filter">Lekce:</label>
+                    <select id="lesson-filter">
+                        <option value="">Všechny lekce</option>
+                        <option value="1">Lekce 1</option>
+                        <option value="2">Lekce 2</option>
+                        <option value="3">Lekce 3</option>
+                        <option value="4">Lekce 4</option>
+                        <option value="5">Lekce 5</option>
+                        <option value="6">Lekce 6</option>
+                        <option value="7">Lekce 7</option>
+                        <option value="8">Lekce 8</option>
+                        <option value="9">Lekce 9</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="word-type-filter">Slovní Druh:</label>
+                    <select id="word-type-filter">
+                        <option value="">Všechny druhy</option>
+                        <option value="podstatné jméno">Podstatné jméno (Noun)</option>
+                        <option value="sloveso">Sloveso (Verb)</option>
+                        <option value="přídavné jméno">Přídavné jméno (Adjective)</option>
+                        <option value="spojka">Spojka (Conjunction)</option>
+                        <option value="částice">Částice (Particle)</option>
+                        <option value="předložkové spojení">Předložkové spojení (Prep. Phrase)</option>
+                        <option value="tázací zájmeno">Tázací zájmeno (Interrogative Pronoun)</option>
+                        <option value="tázací příslovce">Tázací příslovce (Interrogative Adverb)</option>
+                        <option value="tázací výraz">Tázací výraz (Interrogative Expression)</option>
+                        <option value="fráze">Fráze (Phrase)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="gender-filter">Rod (pouze pro existující):</label>
+                    <select id="gender-filter">
+                        <option value="">Všechny rody</option>
+                        <option value="der">der (Maskulinum)</option>
+                        <option value="die">die (Femininum)</option>
+                        <option value="das">das (Neutrum)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>
+                        <input type="checkbox" id="include-plural" checked>
+                        Zahrnout otázky na množné číslo
+                    </label>
+                </div>
+
+                <div class="filter-stats">
+                    <p id="available-items">Dostupná slovíčka: 0</p>
+                </div>
+            </section>
+
+            <!-- Quiz Mode Section -->
+            <section class="quiz-mode-section">
+                <h2>Režim Kvízu</h2>
+                <div class="mode-toggle">
+                    <button class="mode-btn active" data-mode="cs-to-de">
+                        🇨🇿 Čeština → Němčina
+                    </button>
+                    <button class="mode-btn" data-mode="de-to-cs">
+                        🇩🇪 Němčina → Čeština
+                    </button>
+                </div>
+            </section>
+
+            <!-- Quiz Section -->
+            <section class="quiz-section">
+                <div class="quiz-content" id="quiz-content">
+                    <div class="quiz-loading">
+                        <p>Klikněte na tlačítko níže pro začátek kvízu</p>
+                        <button id="start-button" class="btn-start">Začít Kvíz</button>
+                    </div>
+                </div>
+
+                <div class="quiz-footer" id="quiz-footer" style="display: none;">
+                    <div class="score-display">
+                        <p>Správně: <span id="correct-count">0</span> / <span id="total-count">0</span></p>
+                        <p>Skóre: <span id="score-percent">0</span>%</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

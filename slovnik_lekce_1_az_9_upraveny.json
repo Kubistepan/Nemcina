@@ -1,0 +1,5926 @@
+{
+  "nazev": "Slovník němčiny – lekce 1 až 9",
+  "pocet_polozek": 740,
+  "polozky": [
+    {
+      "cesky": "adresa",
+      "nemecky": "Adresse",
+      "rod": "die",
+      "mnozne_cislo": "Adressen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "emailová adresa",
+      "nemecky": "E-Mail-Adresse",
+      "rod": "die",
+      "mnozne_cislo": "E-Mail-Adressen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "internetová adresa",
+      "nemecky": "Internet-Adresse",
+      "rod": "die",
+      "mnozne_cislo": "Internet-Adressen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "odpověď",
+      "nemecky": "Antwort",
+      "rod": "die",
+      "mnozne_cislo": "Antworten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "úkol",
+      "nemecky": "Aufgabe",
+      "rod": "die",
+      "mnozne_cislo": "Aufgaben",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "domácí úkol",
+      "nemecky": "Hausaufgabe",
+      "rod": "die",
+      "mnozne_cislo": "Hausaufgaben",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "kniha",
+      "nemecky": "Buch",
+      "rod": "das",
+      "mnozne_cislo": "Bücher",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "učebnice",
+      "nemecky": "Lehrbuch",
+      "rod": "das",
+      "mnozne_cislo": "Lehrbücher",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "pracovní sešit (k učebnici)",
+      "nemecky": "Übungsbuch",
+      "rod": "das",
+      "mnozne_cislo": "Übungsbücher",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "kancelář",
+      "nemecky": "Büro",
+      "rod": "das",
+      "mnozne_cislo": "Büros",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "foto",
+      "nemecky": "Foto",
+      "rod": "das",
+      "mnozne_cislo": "Fotos",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "otázka",
+      "nemecky": "Frage",
+      "rod": "die",
+      "mnozne_cislo": "Fragen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "paní, žena",
+      "nemecky": "Frau",
+      "rod": "die",
+      "mnozne_cislo": "Frauen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "rozhovor",
+      "nemecky": "Gespräch",
+      "rod": "das",
+      "mnozne_cislo": "Gespräche",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "pan",
+      "nemecky": "Herr",
+      "rod": "der",
+      "mnozne_cislo": "Herren",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "jméno",
+      "nemecky": "Name",
+      "rod": "der",
+      "mnozne_cislo": "Namen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "křestní jméno",
+      "nemecky": "Vorname",
+      "rod": "der",
+      "mnozne_cislo": "Vornamen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "příjmení",
+      "nemecky": "Familienname",
+      "rod": "der",
+      "mnozne_cislo": "Familiennamen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "příjmení",
+      "nemecky": "Nachname",
+      "rod": "der",
+      "mnozne_cislo": "Nachnamen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "název firmy",
+      "nemecky": "Firmenname",
+      "rod": "der",
+      "mnozne_cislo": "Firmennamen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "číslo",
+      "nemecky": "Nummer",
+      "rod": "die",
+      "mnozne_cislo": "Nummern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "číslo domu",
+      "nemecky": "Hausnummer",
+      "rod": "die",
+      "mnozne_cislo": "Hausnummern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "telefonní číslo (obvykle pevná linka)",
+      "nemecky": "Telefonnummer",
+      "rod": "die",
+      "mnozne_cislo": "Telefonnummern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "mobilní číslo (oficiálně)",
+      "nemecky": "Mobilfunknummer",
+      "rod": "die",
+      "mnozne_cislo": "Mobilfunknummern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "mobilní číslo",
+      "nemecky": "Handynummer",
+      "rod": "die",
+      "mnozne_cislo": "Handynummern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "jazyk",
+      "nemecky": "Sprache",
+      "rod": "die",
+      "mnozne_cislo": "Sprachen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "město",
+      "nemecky": "Stadt",
+      "rod": "die",
+      "mnozne_cislo": "Städte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "ulice",
+      "nemecky": "Straße",
+      "rod": "die",
+      "mnozne_cislo": "Straßen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "studium",
+      "nemecky": "Studium",
+      "rod": "das",
+      "mnozne_cislo": "Studien",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "vizitka",
+      "nemecky": "Visitenkarte",
+      "rod": "die",
+      "mnozne_cislo": "Visitenkarten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "představení, seznámení",
+      "nemecky": "Vorstellung",
+      "rod": "die",
+      "mnozne_cislo": "Vorstellungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "číslo",
+      "nemecky": "Zahl",
+      "rod": "die",
+      "mnozne_cislo": "Zahlen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "poštovní směrovací číslo",
+      "nemecky": "Postleitzahl",
+      "rod": "die",
+      "mnozne_cislo": "Postleitzahlen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "pracovat",
+      "nemecky": "arbeiten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "odpovídat",
+      "nemecky": "antworten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "ptát se",
+      "nemecky": "fragen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "mít (vlastnit)",
+      "nemecky": "haben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "jmenovat se",
+      "nemecky": "heißen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "poslouchat, slyšet",
+      "nemecky": "hören",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "přijít, přicházet, pocházet",
+      "nemecky": "kommen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "učit se",
+      "nemecky": "lernen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "číst",
+      "nemecky": "lesen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "dělat",
+      "nemecky": "machen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "být",
+      "nemecky": "sein",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "psát",
+      "nemecky": "schreiben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "mluvit",
+      "nemecky": "sprechen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "studovat",
+      "nemecky": "studieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "rozumět",
+      "nemecky": "verstehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 1
+    },
+    {
+      "cesky": "ano",
+      "nemecky": "ja",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "částice",
+      "lekce": 1
+    },
+    {
+      "cesky": "ne",
+      "nemecky": "nein",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "částice",
+      "lekce": 1
+    },
+    {
+      "cesky": "velký",
+      "nemecky": "groß",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "malý",
+      "nemecky": "klein",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "nesprávně",
+      "nemecky": "falsch",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "správně",
+      "nemecky": "richtig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "formální",
+      "nemecky": "formell",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "neformální",
+      "nemecky": "informell",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 1
+    },
+    {
+      "cesky": "ve dvou",
+      "nemecky": "zu zweit",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 1
+    },
+    {
+      "cesky": "kdo",
+      "nemecky": "was",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací zájmeno",
+      "lekce": 1
+    },
+    {
+      "cesky": "kdy",
+      "nemecky": "wann",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "proč",
+      "nemecky": "warum",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "kdo",
+      "nemecky": "wer",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací zájmeno",
+      "lekce": 1
+    },
+    {
+      "cesky": "jak",
+      "nemecky": "wie",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "kolik",
+      "nemecky": "wie viel",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací výraz",
+      "lekce": 1
+    },
+    {
+      "cesky": "kde",
+      "nemecky": "wo",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "odkud",
+      "nemecky": "woher",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "kam",
+      "nemecky": "wohin",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací příslovce",
+      "lekce": 1
+    },
+    {
+      "cesky": "ale",
+      "nemecky": "aber",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "spojka",
+      "lekce": 1
+    },
+    {
+      "cesky": "neboť, protože",
+      "nemecky": "denn",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "spojka",
+      "lekce": 1
+    },
+    {
+      "cesky": "nebo",
+      "nemecky": "oder",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "spojka",
+      "lekce": 1
+    },
+    {
+      "cesky": "a",
+      "nemecky": "und",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "spojka",
+      "lekce": 1
+    },
+    {
+      "cesky": "Srdečně vítejte. / Vítáme Vás.",
+      "nemecky": "Herzlich Willkommen!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Ahoj.",
+      "nemecky": "Hallo!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Dobré ráno.",
+      "nemecky": "Guten Morgen!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Dobrý den.",
+      "nemecky": "Guten Tag!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Dobrý večer.",
+      "nemecky": "Guten Abend!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Jak se máte? (vykání)",
+      "nemecky": "Wie geht es Ihnen?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Jak se máš?",
+      "nemecky": "Wie gehtʼs dir?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Mám se dobře / špatně.",
+      "nemecky": "Es geht mir gut / schlecht.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Těší mě.",
+      "nemecky": "Freut mich! (= Es freut mich!)",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Na shledanou.",
+      "nemecky": "Auf Wiedersehen.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Ahoj (pouze na rozloučenou).",
+      "nemecky": "Tschüss.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Brzy na viděnou.",
+      "nemecky": "Bis bald!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Zítra na viděnou.",
+      "nemecky": "Bis morgen!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Dobrou noc.",
+      "nemecky": "Gute Nacht!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Rozumím.",
+      "nemecky": "Ich verstehe.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "Nerozumím.",
+      "nemecky": "Ich verstehe nicht.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 1
+    },
+    {
+      "cesky": "oddělení",
+      "nemecky": "Abteilung",
+      "rod": "die",
+      "mnozne_cislo": "Abteilungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "finanční oddělení",
+      "nemecky": "Finanzabteilung",
+      "rod": "die",
+      "mnozne_cislo": "Finanzabteilungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "oddělení IT",
+      "nemecky": "IT-Abteilung",
+      "rod": "die",
+      "mnozne_cislo": "IT-Abteilungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "oddělení marketingu",
+      "nemecky": "Marketingabteilung",
+      "rod": "die",
+      "mnozne_cislo": "Marketingabteilungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "právník",
+      "nemecky": "Anwalt",
+      "rod": "der",
+      "mnozne_cislo": "Anwälte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "právnička",
+      "nemecky": "Anwältin",
+      "rod": "die",
+      "mnozne_cislo": "Anwältinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "práce",
+      "nemecky": "Arbeit",
+      "rod": "die",
+      "mnozne_cislo": "Arbeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "lékař",
+      "nemecky": "Arzt",
+      "rod": "der",
+      "mnozne_cislo": "Ärzte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "lékařka",
+      "nemecky": "Ärztin",
+      "rod": "die",
+      "mnozne_cislo": "Ärztinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "asistent",
+      "nemecky": "Assistent",
+      "rod": "der",
+      "mnozne_cislo": "Assistenten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "asistentka",
+      "nemecky": "Assistentin",
+      "rod": "die",
+      "mnozne_cislo": "Assistentinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "povolání",
+      "nemecky": "Beruf",
+      "rod": "der",
+      "mnozne_cislo": "Berufe",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "mail",
+      "nemecky": "E-Mail",
+      "rod": "die",
+      "mnozne_cislo": "E-Mails",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "šéf",
+      "nemecky": "Chef",
+      "rod": "der",
+      "mnozne_cislo": "Chefs",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "šéfka",
+      "nemecky": "Chefin",
+      "rod": "die",
+      "mnozne_cislo": "Chefinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "oslava",
+      "nemecky": "Feier",
+      "rod": "die",
+      "mnozne_cislo": "Feiern",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "firma",
+      "nemecky": "Firma",
+      "rod": "die",
+      "mnozne_cislo": "Firmen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "vedení firmy",
+      "nemecky": "Geschäftsführung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "ředitel firmy",
+      "nemecky": "Geschäftsführer",
+      "rod": "der",
+      "mnozne_cislo": "Geschäftsführer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "ředitelka firmy",
+      "nemecky": "Geschäftsführerin",
+      "rod": "die",
+      "mnozne_cislo": "Geschäftsführerinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "inženýr",
+      "nemecky": "Ingenieur",
+      "rod": "der",
+      "mnozne_cislo": "Ingenieure",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "inženýrka",
+      "nemecky": "Ingenieurin",
+      "rod": "die",
+      "mnozne_cislo": "Ingenieurinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "rok",
+      "nemecky": "Jahr",
+      "rod": "das",
+      "mnozne_cislo": "Jahre",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "obchodník",
+      "nemecky": "Kaufmann",
+      "rod": "der",
+      "mnozne_cislo": "Kaufleute",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "obchodnice",
+      "nemecky": "Kauffrau",
+      "rod": "die",
+      "mnozne_cislo": "Kauffrauen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "kolega",
+      "nemecky": "Kollege",
+      "rod": "der",
+      "mnozne_cislo": "Kollegen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "kolegyně",
+      "nemecky": "Kollegin",
+      "rod": "die",
+      "mnozne_cislo": "Kolleginnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "učitel",
+      "nemecky": "Lehrer",
+      "rod": "der",
+      "mnozne_cislo": "Lehrer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "učitelka",
+      "nemecky": "Lehrerin",
+      "rod": "die",
+      "mnozne_cislo": "Lehrerinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "vedoucí (m. r.)",
+      "nemecky": "Leiter",
+      "rod": "der",
+      "mnozne_cislo": "Leiter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "vedoucí týmu (m. r.)",
+      "nemecky": "Teamleiter",
+      "rod": "der",
+      "mnozne_cislo": "Teamleiter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "vedoucí (ž. r.)",
+      "nemecky": "Leiterin",
+      "rod": "die",
+      "mnozne_cislo": "Leiterinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "manažer",
+      "nemecky": "Manager",
+      "rod": "der",
+      "mnozne_cislo": "Manager",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "manažerka",
+      "nemecky": "Managerin",
+      "rod": "die",
+      "mnozne_cislo": "Managerinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "marketing",
+      "nemecky": "Marketing",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "člověk",
+      "nemecky": "Mensch",
+      "rod": "der",
+      "mnozne_cislo": "Menschen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "zaměstnanec, kolega",
+      "nemecky": "Mitarbeiter",
+      "rod": "der",
+      "mnozne_cislo": "Mitarbeiter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "zaměstnankyně, kolegyně",
+      "nemecky": "Mitarbeiterin",
+      "rod": "die",
+      "mnozne_cislo": "Mitarbeiterinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "praktikant",
+      "nemecky": "Praktikant",
+      "rod": "der",
+      "mnozne_cislo": "Praktikanten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "praktikantka",
+      "nemecky": "Praktikantin",
+      "rod": "die",
+      "mnozne_cislo": "Praktikantinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "personální referent",
+      "nemecky": "Personalreferent",
+      "rod": "der",
+      "mnozne_cislo": "Personalreferenten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "personální referentka",
+      "nemecky": "Personalreferentin",
+      "rod": "die",
+      "mnozne_cislo": "Personalreferentinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "programátor",
+      "nemecky": "Programmierer",
+      "rod": "der",
+      "mnozne_cislo": "Programmierer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "programátorka",
+      "nemecky": "Programmiererin",
+      "rod": "die",
+      "mnozne_cislo": "Programmiererinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "procent",
+      "nemecky": "Prozent",
+      "rod": "das",
+      "mnozne_cislo": "Prozente",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "situace",
+      "nemecky": "Situation",
+      "rod": "die",
+      "mnozne_cislo": "Situationen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "státní příslušnost",
+      "nemecky": "Staatsangehörigkeit",
+      "rod": "die",
+      "mnozne_cislo": "Staatsangehörigkeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "tým",
+      "nemecky": "Team",
+      "rod": "das",
+      "mnozne_cislo": "Teams",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "předvolba (tel.)",
+      "nemecky": "Vorwahl",
+      "rod": "die",
+      "mnozne_cislo": "Vorwahlen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "bydliště",
+      "nemecky": "Wohnort",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "myslet si, věřit",
+      "nemecky": "glauben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 2
+    },
+    {
+      "cesky": "žít",
+      "nemecky": "leben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 2
+    },
+    {
+      "cesky": "říci",
+      "nemecky": "sagen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 2
+    },
+    {
+      "cesky": "mluvit (obvykle s jazyky)",
+      "nemecky": "sprechen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 2
+    },
+    {
+      "cesky": "bydlet",
+      "nemecky": "wohnen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 2
+    },
+    {
+      "cesky": "dlouhý",
+      "nemecky": "lang",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "krátký",
+      "nemecky": "kurz",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "dobrý",
+      "nemecky": "gut",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "špatný",
+      "nemecky": "schlecht",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "rychlý",
+      "nemecky": "schnell",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "pomalý",
+      "nemecky": "langsam",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "hezký",
+      "nemecky": "schön",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "ošklivý",
+      "nemecky": "hässlich",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "také",
+      "nemecky": "auch",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "tam",
+      "nemecky": "dort",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "jednou",
+      "nemecky": "einmal",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "teď",
+      "nemecky": "jetzt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "tady",
+      "nemecky": "hier",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "bohužel",
+      "nemecky": "leider",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "ještě",
+      "nemecky": "noch",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "ještě jednou",
+      "nemecky": "noch einmal",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "už",
+      "nemecky": "schon",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "velmi",
+      "nemecky": "sehr",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "tak",
+      "nemecky": "so",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 2
+    },
+    {
+      "cesky": "mnoho",
+      "nemecky": "viel",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 2
+    },
+    {
+      "cesky": "prosím",
+      "nemecky": "bitte",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "částice",
+      "lekce": 2
+    },
+    {
+      "cesky": "děkuji",
+      "nemecky": "danke",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "částice",
+      "lekce": 2
+    },
+    {
+      "cesky": "velmi děkuji",
+      "nemecky": "Vielen Dank!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 2
+    },
+    {
+      "cesky": "Rádo se stalo.",
+      "nemecky": "Gern! = Gerne! = Gern geschehen.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 2
+    },
+    {
+      "cesky": "obrazovka",
+      "nemecky": "Bildschirm",
+      "rod": "der",
+      "mnozne_cislo": "Bildschirme",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "počítač",
+      "nemecky": "Computer",
+      "rod": "der",
+      "mnozne_cislo": "Computer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "tiskárna",
+      "nemecky": "Drucker",
+      "rod": "der",
+      "mnozne_cislo": "Drucker",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "barva",
+      "nemecky": "Farbe",
+      "rod": "die",
+      "mnozne_cislo": "Farben",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "chyba",
+      "nemecky": "Fehler",
+      "rod": "der",
+      "mnozne_cislo": "Fehler",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "okno",
+      "nemecky": "Fenster",
+      "rod": "das",
+      "mnozne_cislo": "Fenster",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "přístroj",
+      "nemecky": "Gerät",
+      "rod": "das",
+      "mnozne_cislo": "Geräte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "dům",
+      "nemecky": "Haus",
+      "rod": "das",
+      "mnozne_cislo": "Häuser",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "sešit",
+      "nemecky": "Heft",
+      "rod": "das",
+      "mnozne_cislo": "Hefte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "pomoc",
+      "nemecky": "Hilfe",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "kalendář",
+      "nemecky": "Kalender",
+      "rod": "der",
+      "mnozne_cislo": "Kalender",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "propiska, kuličkové pero",
+      "nemecky": "Kugelschreiber",
+      "rod": "der",
+      "mnozne_cislo": "Kugelschreiber",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "propiska (hovorově)",
+      "nemecky": "Kuli",
+      "rod": "der",
+      "mnozne_cislo": "Kulis",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "lampa",
+      "nemecky": "Lampe",
+      "rod": "die",
+      "mnozne_cislo": "Lampen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "seznam",
+      "nemecky": "Liste",
+      "rod": "die",
+      "mnozne_cislo": "Listen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "myš",
+      "nemecky": "Maus",
+      "rod": "die",
+      "mnozne_cislo": "Mäuse",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "nábytek",
+      "nemecky": "Möbel",
+      "rod": "das",
+      "mnozne_cislo": "Möbel",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "monitor",
+      "nemecky": "Monitor",
+      "rod": "der",
+      "mnozne_cislo": "Monitore",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "notebook",
+      "nemecky": "Notebook",
+      "rod": "das",
+      "mnozne_cislo": "Notebooks",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "papír",
+      "nemecky": "Papier",
+      "rod": "das",
+      "mnozne_cislo": "Papiere",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "problém",
+      "nemecky": "Problem",
+      "rod": "das",
+      "mnozne_cislo": "Probleme",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "guma",
+      "nemecky": "Radiergummi",
+      "rod": "der",
+      "mnozne_cislo": "Radiergummis",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "police",
+      "nemecky": "Regal",
+      "rod": "das",
+      "mnozne_cislo": "Regale",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "skříň",
+      "nemecky": "Schrank",
+      "rod": "der",
+      "mnozne_cislo": "Schränke",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "servis, služba",
+      "nemecky": "Service",
+      "rod": "der",
+      "mnozne_cislo": "Services",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "zákaznický servis",
+      "nemecky": "Kundenservice",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "tužka",
+      "nemecky": "Stift",
+      "rod": "der",
+      "mnozne_cislo": "Stifte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "židle",
+      "nemecky": "Stuhl",
+      "rod": "der",
+      "mnozne_cislo": "Stühle",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "činnost",
+      "nemecky": "Tätigkeit",
+      "rod": "die",
+      "mnozne_cislo": "Tätigkeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "klávesnice",
+      "nemecky": "Tastatur",
+      "rod": "die",
+      "mnozne_cislo": "Tastaturen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "technika",
+      "nemecky": "Technik",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "technik",
+      "nemecky": "Techniker",
+      "rod": "der",
+      "mnozne_cislo": "Techniker",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "technička",
+      "nemecky": "Technikerin",
+      "rod": "die",
+      "mnozne_cislo": "Technikerinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "telefon",
+      "nemecky": "Telefon",
+      "rod": "das",
+      "mnozne_cislo": "Telefone",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "stůl",
+      "nemecky": "Tisch",
+      "rod": "der",
+      "mnozne_cislo": "Tische",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "psací stůl",
+      "nemecky": "Schreibtisch",
+      "rod": "der",
+      "mnozne_cislo": "Schreibtische",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "dveře",
+      "nemecky": "Tür",
+      "rod": "die",
+      "mnozne_cislo": "Türen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "pokoj",
+      "nemecky": "Zimmer",
+      "rod": "das",
+      "mnozne_cislo": "Zimmer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "byt",
+      "nemecky": "Wohnung",
+      "rod": "die",
+      "mnozne_cislo": "Wohnungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "dostat",
+      "nemecky": "bekommen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "používat",
+      "nemecky": "benutzen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "objednat",
+      "nemecky": "bestellen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "potřebovat",
+      "nemecky": "brauchen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "mít",
+      "nemecky": "haben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "najít",
+      "nemecky": "finden",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "fungovat",
+      "nemecky": "funktionieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "znát",
+      "nemecky": "kennen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "vést, řídit (oddělení, firmu)",
+      "nemecky": "leiten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "vyrábět",
+      "nemecky": "produzieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "opravovat",
+      "nemecky": "reparieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "hledat",
+      "nemecky": "suchen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "telefonovat",
+      "nemecky": "telefonieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "vědět",
+      "nemecky": "wissen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 3
+    },
+    {
+      "cesky": "modrý",
+      "nemecky": "blau",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "hnědý",
+      "nemecky": "braun",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "žlutý",
+      "nemecky": "gelb",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "šedý",
+      "nemecky": "grau",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "zelený",
+      "nemecky": "grün",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "červený",
+      "nemecky": "rot",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "černý",
+      "nemecky": "schwarz",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "bílý",
+      "nemecky": "weiß",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "nefunkční, rozbitý",
+      "nemecky": "kaputt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "starý",
+      "nemecky": "alt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "nový",
+      "nemecky": "neu",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "široký",
+      "nemecky": "breit",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "úzký",
+      "nemecky": "schmal",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "světlý",
+      "nemecky": "hell",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "tmavý",
+      "nemecky": "dunkel",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "známý",
+      "nemecky": "bekannt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "neznámý",
+      "nemecky": "unbekannt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 3
+    },
+    {
+      "cesky": "Jakou barvu má stůl?",
+      "nemecky": "Welche Farbe hat der Tisch?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 3
+    },
+    {
+      "cesky": "Stůl je hnědý.",
+      "nemecky": "Der Tisch ist braun.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 3
+    },
+    {
+      "cesky": "Ještě něco?",
+      "nemecky": "Noch etwas?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 3
+    },
+    {
+      "cesky": "Nic, děkuji.",
+      "nemecky": "Nichts, danke.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 3
+    },
+    {
+      "cesky": "datum",
+      "nemecky": "Datum",
+      "rod": "das",
+      "mnozne_cislo": "Daten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "obor, předmět",
+      "nemecky": "Fach",
+      "rod": "das",
+      "mnozne_cislo": "Fächer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "fakulta",
+      "nemecky": "Fakultät",
+      "rod": "die",
+      "mnozne_cislo": "Fakultäten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "rok",
+      "nemecky": "Jahr",
+      "rod": "das",
+      "mnozne_cislo": "Jahre",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "roční období",
+      "nemecky": "Jahreszeit",
+      "rod": "die",
+      "mnozne_cislo": "Jahreszeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "jaro",
+      "nemecky": "Frühling",
+      "rod": "der",
+      "mnozne_cislo": "Frühlinge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "léto",
+      "nemecky": "Sommer",
+      "rod": "der",
+      "mnozne_cislo": "Sommer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "podzim",
+      "nemecky": "Herbst",
+      "rod": "der",
+      "mnozne_cislo": "Herbste",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "zima",
+      "nemecky": "Winter",
+      "rod": "der",
+      "mnozne_cislo": "Winter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "konference",
+      "nemecky": "Konferenz",
+      "rod": "die",
+      "mnozne_cislo": "Konferenzen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "kurz",
+      "nemecky": "Kurs",
+      "rod": "der",
+      "mnozne_cislo": "Kurse",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "schůze",
+      "nemecky": "Meeting",
+      "rod": "das",
+      "mnozne_cislo": "Meetings",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "minuta",
+      "nemecky": "Minute",
+      "rod": "die",
+      "mnozne_cislo": "Minuten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "měsíc",
+      "nemecky": "Monat",
+      "rod": "der",
+      "mnozne_cislo": "Monate",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "leden",
+      "nemecky": "Januar",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "únor",
+      "nemecky": "Februar",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "březen",
+      "nemecky": "März",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "duben",
+      "nemecky": "April",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "květen",
+      "nemecky": "Mai",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "červen",
+      "nemecky": "Juni",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "červenec",
+      "nemecky": "Juli",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "srpen",
+      "nemecky": "August",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "září",
+      "nemecky": "September",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "říjen",
+      "nemecky": "Oktober",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "listopad",
+      "nemecky": "November",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "prosinec",
+      "nemecky": "Dezember",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "prezentace",
+      "nemecky": "Präsentation",
+      "rod": "die",
+      "mnozne_cislo": "Präsentationen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "seminář",
+      "nemecky": "Seminar",
+      "rod": "das",
+      "mnozne_cislo": "Seminare",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "studium",
+      "nemecky": "Studium",
+      "rod": "das",
+      "mnozne_cislo": "Studien",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "hodina (60 minut), hodina výuky",
+      "nemecky": "Stunde",
+      "rod": "die",
+      "mnozne_cislo": "Stunden",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "hodina němčiny",
+      "nemecky": "Deutschstunde",
+      "rod": "die",
+      "mnozne_cislo": "Deutschstunden",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "den",
+      "nemecky": "Tag",
+      "rod": "der",
+      "mnozne_cislo": "Tage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "pondělí",
+      "nemecky": "Montag",
+      "rod": "der",
+      "mnozne_cislo": "Montage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "úterý",
+      "nemecky": "Dienstag",
+      "rod": "der",
+      "mnozne_cislo": "Dienstage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "středa",
+      "nemecky": "Mittwoch",
+      "rod": "der",
+      "mnozne_cislo": "Mittwoche",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "čtvrtek",
+      "nemecky": "Donnerstag",
+      "rod": "der",
+      "mnozne_cislo": "Donnerstage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "pátek",
+      "nemecky": "Freitag",
+      "rod": "der",
+      "mnozne_cislo": "Freitage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "sobota",
+      "nemecky": "Samstag",
+      "rod": "der",
+      "mnozne_cislo": "Samstage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "neděle",
+      "nemecky": "Sonntag",
+      "rod": "der",
+      "mnozne_cislo": "Sonntage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "část dne",
+      "nemecky": "Tageszeit",
+      "rod": "die",
+      "mnozne_cislo": "Tageszeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "ráno",
+      "nemecky": "Morgen",
+      "rod": "der",
+      "mnozne_cislo": "Morgen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "dopoledne",
+      "nemecky": "Vormittag",
+      "rod": "der",
+      "mnozne_cislo": "Vormittage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "poledne",
+      "nemecky": "Mittag",
+      "rod": "der",
+      "mnozne_cislo": "Mittage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "odpoledne",
+      "nemecky": "Nachmittag",
+      "rod": "der",
+      "mnozne_cislo": "Nachmittage",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "večer",
+      "nemecky": "Abend",
+      "rod": "der",
+      "mnozne_cislo": "Abende",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "noc",
+      "nemecky": "Nacht",
+      "rod": "die",
+      "mnozne_cislo": "Nächte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "termín",
+      "nemecky": "Termin",
+      "rod": "der",
+      "mnozne_cislo": "Termine",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "test",
+      "nemecky": "Test",
+      "rod": "der",
+      "mnozne_cislo": "Tests",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "setkání",
+      "nemecky": "Treffen",
+      "rod": "das",
+      "mnozne_cislo": "Treffen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "univerzita",
+      "nemecky": "Universität",
+      "rod": "die",
+      "mnozne_cislo": "Universitäten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "výuka",
+      "nemecky": "Unterricht",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "hodina (přesný údaj, např. v 8 hodin)",
+      "nemecky": "Uhr",
+      "rod": "die",
+      "mnozne_cislo": "Uhren",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "přednáška",
+      "nemecky": "Vorlesung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "týden",
+      "nemecky": "Woche",
+      "rod": "die",
+      "mnozne_cislo": "Wochen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "víkend",
+      "nemecky": "Wochenende",
+      "rod": "das",
+      "mnozne_cislo": "Wochenenden",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "čas",
+      "nemecky": "Zeit",
+      "rod": "die",
+      "mnozne_cislo": "en",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "navštívit",
+      "nemecky": "besuchen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "jíst",
+      "nemecky": "essen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "jít na jídlo",
+      "nemecky": "essen gehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "obědvat",
+      "nemecky": "zu Mittag essen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "večeřet",
+      "nemecky": "zu Abend essen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "jít",
+      "nemecky": "gehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "jít do kina",
+      "nemecky": "ins Kino gehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "mít",
+      "nemecky": "haben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "mít výuku, školu",
+      "nemecky": "Unterricht haben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "organizovat",
+      "nemecky": "organisieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "plánovat",
+      "nemecky": "planen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "potkat",
+      "nemecky": "treffen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 4
+    },
+    {
+      "cesky": "včera",
+      "nemecky": "gestern",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "jiné",
+      "lekce": 4
+    },
+    {
+      "cesky": "dnes",
+      "nemecky": "heute",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "jiné",
+      "lekce": 4
+    },
+    {
+      "cesky": "zítra",
+      "nemecky": "morgen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "jiné",
+      "lekce": 4
+    },
+    {
+      "cesky": "často",
+      "nemecky": "oft",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "jiné",
+      "lekce": 4
+    },
+    {
+      "cesky": "zřídka",
+      "nemecky": "selten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "jiné",
+      "lekce": 4
+    },
+    {
+      "cesky": "brzy",
+      "nemecky": "früh",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "pozdě",
+      "nemecky": "spät",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "volný",
+      "nemecky": "frei",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "zaneprázdněný",
+      "nemecky": "beschäftigt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 4
+    },
+    {
+      "cesky": "ráno",
+      "nemecky": "morgens / am Morgen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "dopoledne",
+      "nemecky": "vormittags / am Vormittag",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "v poledne",
+      "nemecky": "mittags / am Mittag / zu Mittag",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "odpoledne",
+      "nemecky": "nachmittags / am Nachmittag",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "večer",
+      "nemecky": "abends / am Abend",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "v noci",
+      "nemecky": "nachts / in der Nacht",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Kolik je hodin?",
+      "nemecky": "Wie viel Uhr ist es? / Wie spät ist es?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Je 8:45.",
+      "nemecky": "Es ist 8:45 Uhr.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Jde to dnes v 11 hodin?",
+      "nemecky": "Geht es heute um 11 Uhr?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Ano, to jde. / Ne, to nejde.",
+      "nemecky": "Ja, es geht. / Nein, es geht nicht.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Máš čas?",
+      "nemecky": "Hast du Zeit?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Mám čas. / Nemám čas.",
+      "nemecky": "Ich habe Zeit. / Ich habe keine Zeit.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "V kolik hodin můžeš?",
+      "nemecky": "Um wie viel Uhr kannst du?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Kolikátého je dnes?",
+      "nemecky": "Der Wievielte ist heute?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "Dnes je 1. listopadu.",
+      "nemecky": "Heute ist der erste November.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 4
+    },
+    {
+      "cesky": "oddělení",
+      "nemecky": "Abteilung",
+      "rod": "die",
+      "mnozne_cislo": "Abteilungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "účetnictví",
+      "nemecky": "Buchhaltung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "vývoj, rozvoj",
+      "nemecky": "Entwicklung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "oddělení IT",
+      "nemecky": "IT-Abteilung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "výroba",
+      "nemecky": "Fertigung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "logistika",
+      "nemecky": "Logistik",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "personální oddělení",
+      "nemecky": "Personalabteilung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "oddělení PR",
+      "nemecky": "PR-Abteilung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "výroba",
+      "nemecky": "Produktion",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "správa",
+      "nemecky": "Verwaltung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "reklama",
+      "nemecky": "Werbung",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "oddělení nákupu",
+      "nemecky": "Einkauf",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "zákaznický servis",
+      "nemecky": "Kundenservice",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "odbytové oddělení",
+      "nemecky": "Vertrieb",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "marketing",
+      "nemecky": "Marketing",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "sklad",
+      "nemecky": "Lager",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "příloha (k mailu)",
+      "nemecky": "Anhang",
+      "rod": "der",
+      "mnozne_cislo": "Anhänge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "prohlídka",
+      "nemecky": "Besichtigung",
+      "rod": "die",
+      "mnozne_cislo": "Besichtigungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "prohlídka továrny/podniku",
+      "nemecky": "Werksbesichtigung",
+      "rod": "die",
+      "mnozne_cislo": "Werksbesichtigungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "návštěva",
+      "nemecky": "Besuch",
+      "rod": "der",
+      "mnozne_cislo": "Besuche",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "návštěvník",
+      "nemecky": "Besucher",
+      "rod": "der",
+      "mnozne_cislo": "Besucher",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "návštěvnice",
+      "nemecky": "Besucherin",
+      "rod": "die",
+      "mnozne_cislo": "Besucherinnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "film",
+      "nemecky": "Film",
+      "rod": "der",
+      "mnozne_cislo": "Filme",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "skupina",
+      "nemecky": "Gruppe",
+      "rod": "die",
+      "mnozne_cislo": "Gruppen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "hala",
+      "nemecky": "Halle",
+      "rod": "die",
+      "mnozne_cislo": "Hallen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "mobilní telefon",
+      "nemecky": "Handy",
+      "rod": "das",
+      "mnozne_cislo": "Handys",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "internet",
+      "nemecky": "Internet",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "na internetu",
+      "nemecky": "im Internet",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "rozhovor",
+      "nemecky": "Interview",
+      "rod": "das",
+      "mnozne_cislo": "Interviews",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "kantýna",
+      "nemecky": "Kantine",
+      "rod": "die",
+      "mnozne_cislo": "Kantinen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "stroj",
+      "nemecky": "Maschine",
+      "rod": "die",
+      "mnozne_cislo": "Maschinen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "mechanik",
+      "nemecky": "Mechaniker",
+      "rod": "der",
+      "mnozne_cislo": "Mechaniker",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "organizace",
+      "nemecky": "Organisation",
+      "rod": "die",
+      "mnozne_cislo": "Organisationen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "přestávka",
+      "nemecky": "Pause",
+      "rod": "die",
+      "mnozne_cislo": "Pausen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "polední přestávka",
+      "nemecky": "Mittagspause",
+      "rod": "die",
+      "mnozne_cislo": "Mittagspausen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "produkce, výroba",
+      "nemecky": "Produktion",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "kouření",
+      "nemecky": "Rauchen",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "cesta",
+      "nemecky": "Reise",
+      "rod": "die",
+      "mnozne_cislo": "Reisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "služební cesta",
+      "nemecky": "Dienstreise",
+      "rod": "die",
+      "mnozne_cislo": "Dienstreisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "podnik, firma",
+      "nemecky": "Unternehmen",
+      "rod": "das",
+      "mnozne_cislo": "Unternehmen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "představení, představa",
+      "nemecky": "Vorstellung",
+      "rod": "die",
+      "mnozne_cislo": "Vorstellungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "továrna, dílo",
+      "nemecky": "Werk",
+      "rod": "das",
+      "mnozne_cislo": "Werke",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "prohlédnout si",
+      "nemecky": "besichtigen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "prodiskutovat",
+      "nemecky": "besprechen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "zůstat",
+      "nemecky": "bleiben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "smět",
+      "nemecky": "dürfen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "natáčet",
+      "nemecky": "filmen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "fotografovat",
+      "nemecky": "fotografieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "instalovat, umístit",
+      "nemecky": "installieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "dělat interview, rozhovor",
+      "nemecky": "interviewen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "moci, umět",
+      "nemecky": "können",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "kontrolovat",
+      "nemecky": "kontrollieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "chtěl(a) by-",
+      "nemecky": "möchte-",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "muset",
+      "nemecky": "müssen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "prezentovat",
+      "nemecky": "präsentieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "kouřit",
+      "nemecky": "rauchen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "poslat",
+      "nemecky": "schicken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "spát",
+      "nemecky": "schlafen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "vidět, dívat se",
+      "nemecky": "sehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "nosit",
+      "nemecky": "tragen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "představovat",
+      "nemecky": "vorstellen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "chtít",
+      "nemecky": "wollen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 5
+    },
+    {
+      "cesky": "přátelský",
+      "nemecky": "freundlich",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "nepřátelský",
+      "nemecky": "unfreundlich",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "přesný",
+      "nemecky": "genau",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "nepřesný",
+      "nemecky": "ungenau",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "horký",
+      "nemecky": "heiß",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "studený",
+      "nemecky": "kalt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "nudný",
+      "nemecky": "langweilig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "zajímavý",
+      "nemecky": "interessant",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "hlasitý",
+      "nemecky": "laut",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "tichý",
+      "nemecky": "leise",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 5
+    },
+    {
+      "cesky": "domů",
+      "nemecky": "nach Hause",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovečné spojení",
+      "lekce": 5
+    },
+    {
+      "cesky": "doma",
+      "nemecky": "zu Hause",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovečné spojení",
+      "lekce": 5
+    },
+    {
+      "cesky": "Pojďte dál.",
+      "nemecky": "Kommen Sie herein!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "Omlouvám se.",
+      "nemecky": "Entschulding.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "Nic se neděje. (Doslova: Žádný problém.)",
+      "nemecky": "Kein Problem.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "Smím tady kouřit?",
+      "nemecky": "Darf ich hier rauchen?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "Smí se tady kouřit?",
+      "nemecky": "Darf man hier rauchen?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "To je možné.",
+      "nemecky": "Das ist möglich.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "To není možné.",
+      "nemecky": "Das ist nicht möglich.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "To je dovoleno.",
+      "nemecky": "Das ist erlaubt.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "To je zakázáno.",
+      "nemecky": "Das ist verboten.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 5
+    },
+    {
+      "cesky": "příloha (jídlo)",
+      "nemecky": "Beilage",
+      "rod": "die",
+      "mnozne_cislo": "Beilagen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "pivo",
+      "nemecky": "Bier",
+      "rod": "das",
+      "mnozne_cislo": "Biere",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "chléb",
+      "nemecky": "Brot",
+      "rod": "das",
+      "mnozne_cislo": "Brote",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "cent",
+      "nemecky": "Cent",
+      "rod": "der",
+      "mnozne_cislo": "Cents",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "žízeň",
+      "nemecky": "Durst",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "zmrzlina",
+      "nemecky": "Eis",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "hrášek",
+      "nemecky": "Erbse",
+      "rod": "die",
+      "mnozne_cislo": "Erbsen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "euro",
+      "nemecky": "Euro",
+      "rod": "der",
+      "mnozne_cislo": "Euros",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "ryba",
+      "nemecky": "Fisch",
+      "rod": "der",
+      "mnozne_cislo": "Fische",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "maso",
+      "nemecky": "Fleisch",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "kuřecí",
+      "nemecky": "Hühnerfleisch",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "hovězí",
+      "nemecky": "Rindfleisch",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "vepřové",
+      "nemecky": "Schweinefleisch",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "host",
+      "nemecky": "Gast",
+      "rod": "der",
+      "mnozne_cislo": "Gäste",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "peníze",
+      "nemecky": "Geld",
+      "rod": "das",
+      "mnozne_cislo": "Gelder",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "jídlo, chod",
+      "nemecky": "Gericht",
+      "rod": "das",
+      "mnozne_cislo": "Gerichte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "hlavní chod",
+      "nemecky": "Hauptgericht",
+      "rod": "das",
+      "mnozne_cislo": "Hauptgerichte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "zelenina",
+      "nemecky": "Gemüse",
+      "rod": "das",
+      "mnozne_cislo": "Gemüse",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "sklenice",
+      "nemecky": "Glas",
+      "rod": "das",
+      "mnozne_cislo": "Gläser",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "koníček",
+      "nemecky": "Hobby",
+      "rod": "das",
+      "mnozne_cislo": "Hobbys",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "hlad",
+      "nemecky": "Hunger",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "káva",
+      "nemecky": "Kaffee",
+      "rod": "der",
+      "mnozne_cislo": "Kaffees",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "karta (často platební)",
+      "nemecky": "Karte",
+      "rod": "die",
+      "mnozne_cislo": "Karten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "jídelní lístek",
+      "nemecky": "Speisekarte",
+      "rod": "die",
+      "mnozne_cislo": "Speisekarten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "brambora",
+      "nemecky": "Kartoffel",
+      "rod": "die",
+      "mnozne_cislo": "Kartoffeln",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "číšník",
+      "nemecky": "Kellner",
+      "rod": "der",
+      "mnozne_cislo": "Kellner",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "dítě",
+      "nemecky": "Kind",
+      "rod": "das",
+      "mnozne_cislo": "er",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "knedlík",
+      "nemecky": "Kloß",
+      "rod": "der",
+      "mnozne_cislo": "Klöße",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "koruna",
+      "nemecky": "Krone",
+      "rod": "die",
+      "mnozne_cislo": "Kronen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "muž, manžel",
+      "nemecky": "Mann",
+      "rod": "der",
+      "mnozne_cislo": "Männer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "mrkev",
+      "nemecky": "Möhre",
+      "rod": "die",
+      "mnozne_cislo": "Möhren",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "nudle",
+      "nemecky": "Nudel",
+      "rod": "die",
+      "mnozne_cislo": "Nudeln",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "pizza",
+      "nemecky": "Pizza",
+      "rod": "die",
+      "mnozne_cislo": "Pizzas",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "rýže",
+      "nemecky": "Reis",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "restaurace",
+      "nemecky": "Restaurant",
+      "rod": "das",
+      "mnozne_cislo": "Restaurants",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "šťáva",
+      "nemecky": "Saft",
+      "rod": "der",
+      "mnozne_cislo": "Säfte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "salát",
+      "nemecky": "Salat",
+      "rod": "der",
+      "mnozne_cislo": "Salate",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "jídlo, pokrm",
+      "nemecky": "Speise",
+      "rod": "die",
+      "mnozne_cislo": "Speisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "předkrm",
+      "nemecky": "Vorspeise",
+      "rod": "die",
+      "mnozne_cislo": "Vorspeisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "hlavní chod",
+      "nemecky": "Hauptspeise",
+      "rod": "die",
+      "mnozne_cislo": "Hauptspeisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "dezert",
+      "nemecky": "Nachspeise",
+      "rod": "die",
+      "mnozne_cislo": "Nachspeisen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "syn",
+      "nemecky": "Sohn",
+      "rod": "der",
+      "mnozne_cislo": "Söhne",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "polévka",
+      "nemecky": "Suppe",
+      "rod": "die",
+      "mnozne_cislo": "Suppen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "čaj",
+      "nemecky": "Tee",
+      "rod": "der",
+      "mnozne_cislo": "Tees",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "dcera",
+      "nemecky": "Tochter",
+      "rod": "die",
+      "mnozne_cislo": "Töchter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "voda",
+      "nemecky": "Wasser",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "víno",
+      "nemecky": "Wein",
+      "rod": "der",
+      "mnozne_cislo": "Weine",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "červené víno",
+      "nemecky": "Rotwein",
+      "rod": "der",
+      "mnozne_cislo": "Rotweine",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "bílé víno",
+      "nemecky": "Weißwein",
+      "rod": "der",
+      "mnozne_cislo": "Weißweine",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "cibule",
+      "nemecky": "Zwiebel",
+      "rod": "die",
+      "mnozne_cislo": "Zwiebeln",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "platit",
+      "nemecky": "bezahlen / zahlen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "objednat si",
+      "nemecky": "bestellen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "doporučit",
+      "nemecky": "empfehlen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "jíst",
+      "nemecky": "essen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "jet",
+      "nemecky": "fahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "běžet",
+      "nemecky": "laufen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "milovat",
+      "nemecky": "lieben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "mít rád",
+      "nemecky": "mögen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "vzít",
+      "nemecky": "nehmen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "zkusit, ochutnat",
+      "nemecky": "probieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "chutnat",
+      "nemecky": "schmecken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "rezervovat",
+      "nemecky": "reservieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "pít",
+      "nemecky": "trinken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 6
+    },
+    {
+      "cesky": "všichni",
+      "nemecky": "alle",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "zájmeno",
+      "lekce": 6
+    },
+    {
+      "cesky": "všechno",
+      "nemecky": "alles",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "zájmeno",
+      "lekce": 6
+    },
+    {
+      "cesky": "trochu",
+      "nemecky": "ein bisschen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "bohužel",
+      "nemecky": "leider",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "jen",
+      "nemecky": "nur",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "hotově",
+      "nemecky": "bar",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "kartou",
+      "nemecky": "mit Karte",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 6
+    },
+    {
+      "cesky": "dohromady",
+      "nemecky": "getrennt",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "zvlášť",
+      "nemecky": "zusammen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 6
+    },
+    {
+      "cesky": "málo",
+      "nemecky": "wenig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "mnoho",
+      "nemecky": "viel",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 6
+    },
+    {
+      "cesky": "Chtěl(a) bych si zarezervovat stůl.",
+      "nemecky": "Ich möchte einen Tisch reservieren.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Na jaké jméno prosím?",
+      "nemecky": "Auf welchen Namen bitte?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Co byste chtěl/a/i objednat?",
+      "nemecky": "Was möchten Sie bestellen?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Co si dáte k pití?",
+      "nemecky": "Was nehmen Sie zum Trinken?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Dám si šálek kávy.",
+      "nemecky": "Ich hätte gern einen Kaffee.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Na předkrm si dám salát.",
+      "nemecky": "Als Vorspeise nehme ich einen Salat.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Chtěli bychom zaplatit.",
+      "nemecky": "Wir möchten zahlen.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "To chutná dobře.",
+      "nemecky": "Das schmeckt gut.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "To souhlasí. To je správně.",
+      "nemecky": "Das stimmt.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Mám žízeň.",
+      "nemecky": "Ich habe Durst. = Ich bin durstig.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Mám hlad.",
+      "nemecky": "Ich habe Hunger. = Ich bin hungrig.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Mám rád/ráda českou kuchyni.",
+      "nemecky": "Ich mag tschechische Küche.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Rád/ráda ochutnávám nové pokrmy.",
+      "nemecky": "Ich probiere gern neue Gerichte.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "Moje nejoblíbenější jídlo je svíčková.",
+      "nemecky": "Mein Lieblingsessen ist Lendenbraten.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 6
+    },
+    {
+      "cesky": "semafor",
+      "nemecky": "Ampel",
+      "rod": "die",
+      "mnozne_cislo": "Ampeln",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "nabídka",
+      "nemecky": "Angebot",
+      "rod": "das",
+      "mnozne_cislo": "Angebote",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "auto",
+      "nemecky": "Auto",
+      "rod": "das",
+      "mnozne_cislo": "Autos",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "cesta, dráha, železnice",
+      "nemecky": "Bahn",
+      "rod": "die",
+      "mnozne_cislo": "Bahnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "dálnice",
+      "nemecky": "Autobahn",
+      "rod": "die",
+      "mnozne_cislo": "Autobahnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "tramvaj",
+      "nemecky": "Straßenbahn",
+      "rod": "die",
+      "mnozne_cislo": "Straßenbahnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "rychlodráha, městská dráha",
+      "nemecky": "S-Bahn",
+      "rod": "die",
+      "mnozne_cislo": "S-Bahnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "metro",
+      "nemecky": "U-Bahn",
+      "rod": "die",
+      "mnozne_cislo": "U-Bahnen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "nádraží",
+      "nemecky": "Bahnhof",
+      "rod": "der",
+      "mnozne_cislo": "Bahnhöfe",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "hlavní nádraží",
+      "nemecky": "Hauptbahnhof",
+      "rod": "der",
+      "mnozne_cislo": "Hauptbahnhöfe",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "banka",
+      "nemecky": "Bank",
+      "rod": "die",
+      "mnozne_cislo": "Banken",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "autobus",
+      "nemecky": "Bus",
+      "rod": "der",
+      "mnozne_cislo": "Busse",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "letiště",
+      "nemecky": "Flughafen",
+      "rod": "der",
+      "mnozne_cislo": "Flughäfen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "letadlo",
+      "nemecky": "Flugzeug",
+      "rod": "das",
+      "mnozne_cislo": "Flugzeuge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "mapa",
+      "nemecky": "Karte",
+      "rod": "die",
+      "mnozne_cislo": "Karten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "křižovatka",
+      "nemecky": "Kreuzung",
+      "rod": "die",
+      "mnozne_cislo": "Kreuzungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "metr",
+      "nemecky": "Meter",
+      "rod": "der",
+      "mnozne_cislo": "Meter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "kilometr",
+      "nemecky": "Kilometer",
+      "rod": "der",
+      "mnozne_cislo": "Kilometer",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "muzeum",
+      "nemecky": "Museum",
+      "rod": "das",
+      "mnozne_cislo": "Museen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "místo",
+      "nemecky": "Ort",
+      "rod": "der",
+      "mnozne_cislo": "Orte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "náměstí",
+      "nemecky": "Platz",
+      "rod": "der",
+      "mnozne_cislo": "Plätze",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "parkoviště",
+      "nemecky": "Parkplatz",
+      "rod": "der",
+      "mnozne_cislo": "Parkplätze",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "směr",
+      "nemecky": "Richtung",
+      "rod": "die",
+      "mnozne_cislo": "Richtungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "centrum města",
+      "nemecky": "Stadtzentrum",
+      "rod": "das",
+      "mnozne_cislo": "Stadtzenten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "dopravní zácpa",
+      "nemecky": "Stau",
+      "rod": "der",
+      "mnozne_cislo": "Staus",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "ulice",
+      "nemecky": "Straße",
+      "rod": "die",
+      "mnozne_cislo": "Straßen; e, Gasse, -n",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "doprava",
+      "nemecky": "Transport",
+      "rod": "der",
+      "mnozne_cislo": "Transporte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "spojení",
+      "nemecky": "Verbindung",
+      "rod": "die",
+      "mnozne_cislo": "Verbindungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "cesta",
+      "nemecky": "Weg",
+      "rod": "der",
+      "mnozne_cislo": "Wege",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "popis cesty",
+      "nemecky": "Wegbeschreibung",
+      "rod": "die",
+      "mnozne_cislo": "Wegbeschreibungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "vlak",
+      "nemecky": "Zug",
+      "rod": "der",
+      "mnozne_cislo": "Züge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 7
+    },
+    {
+      "cesky": "odbočit",
+      "nemecky": "abbiegen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "odjet, sjet",
+      "nemecky": "abfahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "vybalit",
+      "nemecky": "auspacken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "popsat",
+      "nemecky": "beschreiben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "zůstat",
+      "nemecky": "bleiben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "trvat (časově)",
+      "nemecky": "dauern",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "zařídit, zřídit",
+      "nemecky": "einrichten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "zabalit",
+      "nemecky": "einpacken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "doufat",
+      "nemecky": "hoffen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "vyzvednout",
+      "nemecky": "holen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "koupit vs prodat",
+      "nemecky": "kaufen vs verkaufen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "parkovat",
+      "nemecky": "parken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "poslat",
+      "nemecky": "schicken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "vyrušovat",
+      "nemecky": "stören",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "přejít",
+      "nemecky": "überqueren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "stěhovat se",
+      "nemecky": "umziehen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "opustit",
+      "nemecky": "verlassen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "navrhnout",
+      "nemecky": "vorschlagen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "čekat",
+      "nemecky": "warten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "odjet, jet pryč",
+      "nemecky": "wegfahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "jet dále, pokračovat v jízdě",
+      "nemecky": "weiterfahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "otočit (se)",
+      "nemecky": "wenden",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "jet zpátky, vracet se",
+      "nemecky": "zurückfahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 7
+    },
+    {
+      "cesky": "rovně",
+      "nemecky": "geradeaus",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 7
+    },
+    {
+      "cesky": "doleva",
+      "nemecky": "links",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 7
+    },
+    {
+      "cesky": "doprava",
+      "nemecky": "rechts",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 7
+    },
+    {
+      "cesky": "po (čas), do (místo)",
+      "nemecky": "nach",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložka",
+      "lekce": 7
+    },
+    {
+      "cesky": "od, z",
+      "nemecky": "von",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložka",
+      "lekce": 7
+    },
+    {
+      "cesky": "před",
+      "nemecky": "vor",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložka",
+      "lekce": 7
+    },
+    {
+      "cesky": "cirka, přibližně",
+      "nemecky": "zirka / circa (ca)",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "k",
+      "nemecky": "zu (zum, zur)",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložka",
+      "lekce": 7
+    },
+    {
+      "cesky": "pěšky",
+      "nemecky": "zu Fuß",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovečné spojení",
+      "lekce": 7
+    },
+    {
+      "cesky": "zpátky",
+      "nemecky": "zurück",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 7
+    },
+    {
+      "cesky": "Můžeme si sjednat termín?",
+      "nemecky": "Können wir einen Termin vereinbaren?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Chtěl(a) bych posunout termín.",
+      "nemecky": "Ich möchte einen Termin verschieben.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Nedělejte si starosti.",
+      "nemecky": "Seien Sie unbesorgt!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Promiňte, … (oslovení)",
+      "nemecky": "Entschuldigen Sie bitte, …",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Jak se dostanu na hlavní nádraží?",
+      "nemecky": "Wie komme ich zum Hauptbahnhof?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Jak se dostanu na poštu?",
+      "nemecky": "Wie komme ich zur Post?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Mrzí mě.",
+      "nemecky": "Tut mir leid.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Nevím.",
+      "nemecky": "Ich weiß nicht.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Odbočte doleva.",
+      "nemecky": "Biegen Sie links ab.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Přejděte přes náměstí.",
+      "nemecky": "Überqueren Sie den Platz.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "Jděte rovně.",
+      "nemecky": "Geht immer geradeaus.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 7
+    },
+    {
+      "cesky": "agentura",
+      "nemecky": "Agentur",
+      "rod": "die",
+      "mnozne_cislo": "Agenturen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "aktivita",
+      "nemecky": "Aktivität",
+      "rod": "die",
+      "mnozne_cislo": "Aktivitäten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "zakázka, objednávka",
+      "nemecky": "Auftrag",
+      "rod": "der",
+      "mnozne_cislo": "Aufträge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "zahraničí",
+      "nemecky": "Ausland",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "hora",
+      "nemecky": "Berg",
+      "rod": "der",
+      "mnozne_cislo": "Berge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "prosba",
+      "nemecky": "Bitte",
+      "rod": "die",
+      "mnozne_cislo": "Bitten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "brožura",
+      "nemecky": "Broschüre",
+      "rod": "die",
+      "mnozne_cislo": "Broschüren",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "pozvání, pozvánka",
+      "nemecky": "Einladung",
+      "rod": "die",
+      "mnozne_cislo": "Einladungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "úspěch",
+      "nemecky": "Erfolg",
+      "rod": "der",
+      "mnozne_cislo": "Erfolge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "oslava, svátek",
+      "nemecky": "Feier",
+      "rod": "die",
+      "mnozne_cislo": "Feiern / s, Fest, -e",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "obchodní partner",
+      "nemecky": "Geschäftspartner",
+      "rod": "der",
+      "mnozne_cislo": "Geschäftspartner",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "dějiny, příběh",
+      "nemecky": "Geschichte",
+      "rod": "die",
+      "mnozne_cislo": "Geschichten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "průmysl",
+      "nemecky": "Industrie",
+      "rod": "die",
+      "mnozne_cislo": "Industrien",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "automobilový průmysl",
+      "nemecky": "Autoindustrie",
+      "rod": "die",
+      "mnozne_cislo": "Autoindustrien",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "stavební průmysl",
+      "nemecky": "Bauindustrie",
+      "rod": "die",
+      "mnozne_cislo": "Bauindustrien",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "výročí",
+      "nemecky": "Jubiläum",
+      "rod": "das",
+      "mnozne_cislo": "Jubiläen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "trh",
+      "nemecky": "Markt",
+      "rod": "der",
+      "mnozne_cislo": "Märkte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "strojírenství",
+      "nemecky": "Maschinenbau",
+      "rod": "der",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "moře",
+      "nemecky": "Meer",
+      "rod": "das",
+      "mnozne_cislo": "Meere",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "plánování",
+      "nemecky": "Planung",
+      "rod": "die",
+      "mnozne_cislo": "Planungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "plán",
+      "nemecky": "Plan",
+      "rod": "der",
+      "mnozne_cislo": "Pläne",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "projev, řeč",
+      "nemecky": "Rede",
+      "rod": "die",
+      "mnozne_cislo": "Reden",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "turista",
+      "nemecky": "Tourist",
+      "rod": "der",
+      "mnozne_cislo": "Touristen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "pláž",
+      "nemecky": "Strand",
+      "rod": "der",
+      "mnozne_cislo": "Strände",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "kus",
+      "nemecky": "Stück",
+      "rod": "das",
+      "mnozne_cislo": "Stücke",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "překvapení",
+      "nemecky": "Überraschung",
+      "rod": "die",
+      "mnozne_cislo": "Überraschungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "dovolená",
+      "nemecky": "Urlaub",
+      "rod": "der",
+      "mnozne_cislo": "Urlaube",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "minulost",
+      "nemecky": "Vergangenheit",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "návrh",
+      "nemecky": "Vorschlag",
+      "rod": "der",
+      "mnozne_cislo": "Vorschläge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "časopis",
+      "nemecky": "Zeitschrift",
+      "rod": "die",
+      "mnozne_cislo": "Zeitschriften",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "noviny",
+      "nemecky": "Zeitung",
+      "rod": "die",
+      "mnozne_cislo": "Zeitungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "budoucnost",
+      "nemecky": "Zukunft",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "spolupráce",
+      "nemecky": "Zusammenarbeit",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "odmítnout",
+      "nemecky": "absagen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "nabídnout",
+      "nemecky": "anbieten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "zpracovat",
+      "nemecky": "bearbeiten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "začít",
+      "nemecky": "beginnen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "prosit",
+      "nemecky": "bitten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "zvát",
+      "nemecky": "einladen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "jet, řídit",
+      "nemecky": "fahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "jezdit na kole, lyžovat",
+      "nemecky": "Rad fahren, Ski fahren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "chybět",
+      "nemecky": "fehlen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "slavit",
+      "nemecky": "feiern",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "letět",
+      "nemecky": "fliegen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "vést",
+      "nemecky": "führen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "dát",
+      "nemecky": "geben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "znát",
+      "nemecky": "kennen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "poznat, seznámit se",
+      "nemecky": "kennenlernen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "zkrátit",
+      "nemecky": "kürzen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "cestovat",
+      "nemecky": "reisen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "jezdit na koni",
+      "nemecky": "reiten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "plavat",
+      "nemecky": "schwimmen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "plavit se, plachtit",
+      "nemecky": "segeln",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "mít (povinnost)",
+      "nemecky": "sollen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "hledat",
+      "nemecky": "suchen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "surfovat",
+      "nemecky": "surfen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "účastnit se",
+      "nemecky": "teilnehmen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "navrhnout",
+      "nemecky": "vorschlagen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "putovat, cestovat (pěšky, přírodou)",
+      "nemecky": "wandern",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "přát",
+      "nemecky": "wünshen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "souhlasit",
+      "nemecky": "zusagen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 8
+    },
+    {
+      "cesky": "taktéž, stejně tak",
+      "nemecky": "ebenso",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 8
+    },
+    {
+      "cesky": "úspěšný",
+      "nemecky": "erfolgreich",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "jasný, srozumitelný",
+      "nemecky": "klar",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "sám, sama",
+      "nemecky": "selbst",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "zájmeno",
+      "lekce": 8
+    },
+    {
+      "cesky": "jistý",
+      "nemecky": "sicher",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "nejasný, nesrozumitelný",
+      "nemecky": "unklar",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 8
+    },
+    {
+      "cesky": "zase",
+      "nemecky": "wieder",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 8
+    },
+    {
+      "cesky": "v tomto roce, letos",
+      "nemecky": "dieses Jahr",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "časové určení",
+      "lekce": 8
+    },
+    {
+      "cesky": "v minulém roce, loni",
+      "nemecky": "letztes Jahr",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "časové určení",
+      "lekce": 8
+    },
+    {
+      "cesky": "v příštím roce",
+      "nemecky": "nächstes Jahr",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "časové určení",
+      "lekce": 8
+    },
+    {
+      "cesky": "odkdy (pro budoucnost)",
+      "nemecky": "Ab wann?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "od ledna (budoucího)",
+      "nemecky": "ab Januar",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "odkdy (pro minulost)",
+      "nemecky": "Seit wann?",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "tázací spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "od ledna (minulého)",
+      "nemecky": "seit Januar",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "do zahraničí",
+      "nemecky": "ins Ausland",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "v zahraničí",
+      "nemecky": "im Ausland",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na horách",
+      "nemecky": "in den Bergen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na hory",
+      "nemecky": "in die Berge",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "u moře",
+      "nemecky": "am Meer",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "k moři",
+      "nemecky": "ans Meer",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na dovolené",
+      "nemecky": "im Urlaub",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na dovolenou",
+      "nemecky": "in den Urlaub",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na prázdninách",
+      "nemecky": "in den Ferien",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "na prázdniny",
+      "nemecky": "in die Ferien",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 8
+    },
+    {
+      "cesky": "Zúčastním se oslavy.",
+      "nemecky": "Ich nehme am Fest teil.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 8
+    },
+    {
+      "cesky": "To je dobrý nápad.",
+      "nemecky": "Das ist eine gute Idee.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 8
+    },
+    {
+      "cesky": "Hodně štěstí!",
+      "nemecky": "Viel Erfolg!",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 8
+    },
+    {
+      "cesky": "To je mi jedno.",
+      "nemecky": "Es ist mir egal.",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "fráze",
+      "lekce": 8
+    },
+    {
+      "cesky": "vyúčtování",
+      "nemecky": "Abrechnung",
+      "rod": "die",
+      "mnozne_cislo": "Abrechnungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "data",
+      "nemecky": "Daten",
+      "rod": "die",
+      "mnozne_cislo": "Daten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "dokument, soubor",
+      "nemecky": "Dokument",
+      "rod": "das",
+      "mnozne_cislo": "Dokumente",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zkušenost",
+      "nemecky": "Erfahrung",
+      "rod": "die",
+      "mnozne_cislo": "Erfahrungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "finance",
+      "nemecky": "Finanzen",
+      "rod": "die",
+      "mnozne_cislo": "Finanzen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "jízda, cesta",
+      "nemecky": "Fahrt",
+      "rod": "die",
+      "mnozne_cislo": "Fahrten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "cesta tam",
+      "nemecky": "Hinfahrt",
+      "rod": "die",
+      "mnozne_cislo": "Hinfahrten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "cesta zpět",
+      "nemecky": "Rückfahrt",
+      "rod": "die",
+      "mnozne_cislo": "Rückfahrten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "let",
+      "nemecky": "Flug",
+      "rod": "der",
+      "mnozne_cislo": "Flüge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "formulář",
+      "nemecky": "Formular",
+      "rod": "das",
+      "mnozne_cislo": "Formulare",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "plat",
+      "nemecky": "Gehalt",
+      "rod": "das",
+      "mnozne_cislo": "Gehälter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "hotel",
+      "nemecky": "Hotel",
+      "rod": "das",
+      "mnozne_cislo": "Hotels",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "internet",
+      "nemecky": "Internet",
+      "rod": "das",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "náklady",
+      "nemecky": "Kosten",
+      "rod": "die",
+      "mnozne_cislo": "Kosten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zákazník",
+      "nemecky": "Kunde",
+      "rod": "der",
+      "mnozne_cislo": "Kunden",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zaměstnanec, kolega",
+      "nemecky": "Mitarbeiter",
+      "rod": "der",
+      "mnozne_cislo": "Mitarbeiter",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "pošta",
+      "nemecky": "Post",
+      "rod": "die",
+      "mnozne_cislo": "",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "praxe",
+      "nemecky": "Praktikum",
+      "rod": "das",
+      "mnozne_cislo": "Praktika",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "cena",
+      "nemecky": "Preis",
+      "rod": "der",
+      "mnozne_cislo": "Preise",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "produkt",
+      "nemecky": "Produkt",
+      "rod": "das",
+      "mnozne_cislo": "Produkte",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "program",
+      "nemecky": "Programm",
+      "rod": "das",
+      "mnozne_cislo": "Programme",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zkouška",
+      "nemecky": "Prüfung",
+      "rod": "die",
+      "mnozne_cislo": "Prüfungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "účet, faktura",
+      "nemecky": "Rechnung",
+      "rod": "die",
+      "mnozne_cislo": "Rechnungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "tablet",
+      "nemecky": "Tablet",
+      "rod": "das",
+      "mnozne_cislo": "Tablets",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "činnost",
+      "nemecky": "Tätigkeit",
+      "rod": "die",
+      "mnozne_cislo": "Tätigkeiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "spojení",
+      "nemecky": "Verbindung",
+      "rod": "die",
+      "mnozne_cislo": "Verbindungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "bankovní spojení",
+      "nemecky": "Bankverbindung",
+      "rod": "die",
+      "mnozne_cislo": "Bankverbindungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "smlouva",
+      "nemecky": "Vertrag",
+      "rod": "der",
+      "mnozne_cislo": "Verträge",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "přenocování",
+      "nemecky": "Übernachtung",
+      "rod": "die",
+      "mnozne_cislo": "Übernachtungen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "podklad",
+      "nemecky": "Unterlage",
+      "rod": "die",
+      "mnozne_cislo": "Unterlagen",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zboží",
+      "nemecky": "Ware",
+      "rod": "die",
+      "mnozne_cislo": "Waren",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "webová stránka",
+      "nemecky": "Webseite",
+      "rod": "die",
+      "mnozne_cislo": "Webseiten",
+      "slovni_druh": "podstatné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "analyzovat",
+      "nemecky": "analysieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "vytisknout",
+      "nemecky": "ausdrucken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "vyplnit",
+      "nemecky": "ausfüllen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "vystavit (např. fakturu)",
+      "nemecky": "ausstellen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "stavět",
+      "nemecky": "bauen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "radit (zákazníkům)",
+      "nemecky": "beraten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "zadat (např. údaj)",
+      "nemecky": "eingeben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "pozvat",
+      "nemecky": "einladen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "zaměstnat",
+      "nemecky": "einstellen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "propustit",
+      "nemecky": "entlassen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "vyvíjet",
+      "nemecky": "entwickeln",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "stáhnout (soubor)",
+      "nemecky": "herunterladen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "nahrát (soubor)",
+      "nemecky": "hochladen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "konstruovat",
+      "nemecky": "konstruieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "kopírovat",
+      "nemecky": "kopieren",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "otevřít",
+      "nemecky": "öffnen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "zkoušet",
+      "nemecky": "prüfen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "počítat",
+      "nemecky": "rechnen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "zavřít",
+      "nemecky": "schließen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "uložit",
+      "nemecky": "speichern",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "vydělávat",
+      "nemecky": "verdienen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "zapomenout",
+      "nemecky": "vergessen",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "balit",
+      "nemecky": "verpacken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "posílat",
+      "nemecky": "verschicken",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "spravovat",
+      "nemecky": "verwalten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "sloveso",
+      "lekce": 9
+    },
+    {
+      "cesky": "levný",
+      "nemecky": "günstig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "drahý",
+      "nemecky": "teuer",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "nemocný",
+      "nemecky": "krank",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "zdravý",
+      "nemecky": "gesund",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "pomalý",
+      "nemecky": "langsam",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "rychlý",
+      "nemecky": "schnell",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "lehký, snadný",
+      "nemecky": "leicht",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "složitý",
+      "nemecky": "schwierig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "veselý",
+      "nemecky": "lustig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "smutný",
+      "nemecky": "traurig",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "nahoře",
+      "nemecky": "oben",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 9
+    },
+    {
+      "cesky": "dole",
+      "nemecky": "unten",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "příslovce",
+      "lekce": 9
+    },
+    {
+      "cesky": "slabý",
+      "nemecky": "schwach",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "silný",
+      "nemecky": "stark",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "přídavné jméno",
+      "lekce": 9
+    },
+    {
+      "cesky": "na počítači",
+      "nemecky": "am Computer",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 9
+    },
+    {
+      "cesky": "na internetu",
+      "nemecky": "im Internet",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 9
+    },
+    {
+      "cesky": "na internet",
+      "nemecky": "ins Internet",
+      "rod": "",
+      "mnozne_cislo": "",
+      "slovni_druh": "předložkové spojení",
+      "lekce": 9
+    }
+  ]
+}
