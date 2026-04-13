@@ -331,13 +331,42 @@ function endQuiz() {
             <div class="results-rating">
                 ${getRatingMessage(percentage)}
             </div>
-            <button id="restart-button" class="btn-start">Zkusit Znovu</button>
+            <div class="results-actions">
+                <button id="restart-button" class="btn-start">Zkusit Znovu</button>
+                ${wrongItems.length > 0 ? `<button id="review-wrong-button" class="btn-start">Procvičit špatné (${wrongItems.length})</button>` : ''}
+            </div>
         </div>
     `;
 
     document.getElementById('restart-button').addEventListener('click', () => {
         contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
     });
+
+    if (wrongItems.length > 0) {
+        document.getElementById('review-wrong-button').addEventListener('click', startReviewWrong);
+    }
+}
+
+function startReviewWrong() {
+    if (wrongItems.length === 0) {
+        showMessage('Žádná špatná slovíčka k zopakování.', 'warning');
+        return;
+    }
+
+    questionQueue = shuffleArray([...wrongItems]);
+    wrongItems = [];
+    quizActive = true;
+    correctAnswers = 0;
+    totalQuestions = 0;
+
+    document.querySelector('.filters-section').style.display = 'none';
+    document.querySelector('.quiz-mode-section').style.display = 'none';
+    document.getElementById('quiz-footer').style.display = 'block';
+
+    updateAvailableItems();
+    currentQuestion = generateQuestion();
+    displayQuestion(currentQuestion);
+    updateScoreDisplay();
 }
 
 // Get rating message based on percentage
