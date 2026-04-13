@@ -205,7 +205,33 @@ main {
 .question-input {
     display: flex;
     gap: 10px;
+    margin-bottom: 15px;
+}
+
+.special-chars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     margin-bottom: 20px;
+}
+
+.special-char-btn {
+    padding: 10px 14px;
+    border: 2px solid #ddd;
+    background: white;
+    color: #333;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-width: 50px;
+    text-align: center;
+}
+
+.special-char-btn:hover {
+    border-color: #667eea;
+    color: #667eea;
+    background: #f0f4ff;
 }
 
 #answer-input {

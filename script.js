@@ -123,6 +123,18 @@ function normalizeAnswer(answer) {
     return answer.trim().toLowerCase().replace(/\s+/g, ' ');
 }
 
+function insertSpecialCharacter(char) {
+    const answerInput = document.getElementById('answer-input');
+    if (!answerInput) return;
+
+    const start = answerInput.selectionStart;
+    const end = answerInput.selectionEnd;
+    const currentValue = answerInput.value;
+    answerInput.value = currentValue.slice(0, start) + char + currentValue.slice(end);
+    answerInput.selectionStart = answerInput.selectionEnd = start + char.length;
+    answerInput.focus();
+}
+
 // Check if answer is correct
 function checkAnswer(userAnswer, correctAnswer) {
     const normalized = normalizeAnswer(userAnswer);
@@ -154,6 +166,16 @@ function displayQuestion(question) {
                 <button id="submit-btn" class="btn-submit">Odeslat</button>
             </div>
 
+            <div class="special-chars">
+                <button type="button" class="special-char-btn">ä</button>
+                <button type="button" class="special-char-btn">ö</button>
+                <button type="button" class="special-char-btn">ü</button>
+                <button type="button" class="special-char-btn">Ä</button>
+                <button type="button" class="special-char-btn">Ö</button>
+                <button type="button" class="special-char-btn">Ü</button>
+                <button type="button" class="special-char-btn">ß</button>
+            </div>
+
             <div id="feedback-area"></div>
         </div>
     `;
@@ -167,6 +189,11 @@ function displayQuestion(question) {
     const answerInput = document.getElementById('answer-input');
     answerInput.addEventListener('keypress', (e) => {
         if (e.key === 'Enter') submitAnswer();
+    });
+    document.querySelectorAll('.special-char-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            insertSpecialCharacter(button.textContent);
+        });
     });
     answerInput.focus();
     answerInput.select();
