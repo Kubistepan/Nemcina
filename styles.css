@@ -437,19 +437,31 @@ main {
     margin-bottom: 30px;
 }
 
-.results-rating p {
-    font-size: 1.1em;
-    font-weight: 600;
-    padding: 15px;
-    border-radius: 8px;
-}
+    .results-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
 
-.rating.excellent {
-    background: #d4edda;
-    color: #155724;
-    border-left: 4px solid #28a745;
-}
+    .btn-secondary {
+        background: white;
+        color: #667eea;
+        border: 2px solid #667eea;
+    }
 
+    .btn-secondary:hover {
+        background: #667eea;
+        color: white;
+    }
+
+    .quiz-results-fullscreen {
+        min-height: 380px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
 .rating.good {
     background: #cfe2ff;
     color: #084298;

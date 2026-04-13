@@ -314,15 +314,15 @@ function backToMenu() {
 // End the quiz
 function endQuiz() {
     quizActive = false;
-    document.querySelector('.filters-section').style.display = 'block';
-    document.querySelector('.quiz-mode-section').style.display = 'block';
+    document.querySelector('.filters-section').style.display = 'none';
+    document.querySelector('.quiz-mode-section').style.display = 'none';
     document.getElementById('quiz-footer').style.display = 'none';
     
     const contentArea = document.getElementById('quiz-content');
     const percentage = totalQuestions > 0 ? Math.round((correctAnswers / totalQuestions) * 100) : 0;
     
     contentArea.innerHTML = `
-        <div class="quiz-results">
+        <div class="quiz-results quiz-results-fullscreen">
             <h2>Kvíz Ukončen! 🎉</h2>
             <div class="results-summary">
                 <p>Správné odpovědi: <strong>${correctAnswers} / ${totalQuestions}</strong></p>
@@ -333,14 +333,17 @@ function endQuiz() {
             </div>
             <div class="results-actions">
                 <button id="restart-button" class="btn-start">Zkusit Znovu</button>
+                <button id="back-to-menu-button" class="btn-start btn-secondary">Zpět do Menu</button>
                 ${wrongItems.length > 0 ? `<button id="review-wrong-button" class="btn-start">Procvičit špatné (${wrongItems.length})</button>` : ''}
             </div>
         </div>
     `;
 
     document.getElementById('restart-button').addEventListener('click', () => {
-        contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
+        startQuiz();
     });
+
+    document.getElementById('back-to-menu-button').addEventListener('click', backToMenu);
 
     if (wrongItems.length > 0) {
         document.getElementById('review-wrong-button').addEventListener('click', startReviewWrong);
