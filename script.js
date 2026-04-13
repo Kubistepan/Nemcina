@@ -12,14 +12,31 @@ let quizHistory = [];
 // Load vocabulary data
 async function loadVocabulary() {
     try {
+        console.log('Starting vocabulary load...');
         const response = await fetch('slovnik_lekce_1_az_9_upraveny.json');
+        console.log('Response status:', response.status, response.statusText);
+        
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        
         const data = await response.json();
+        console.log('Data loaded, structure:', data);
+        console.log('polozky exists:', !!data.polozky);
+        console.log('polozky is array:', Array.isArray(data.polozky));
+        
+        if (!data.polozky || !Array.isArray(data.polozky)) {
+            throw new Error('Invalid data structure: missing or invalid polozky field');
+        }
+        
         vocabularyData = data.polozky;
+        console.log('Vocabulary loaded successfully:', vocabularyData.length, 'items');
         updateAvailableItems();
-        console.log('Vocabulary loaded:', vocabularyData.length, 'items');
     } catch (error) {
         console.error('Error loading vocabulary:', error);
-        alert('Chyba při načítání slovníku!');
+        console.error('Error message:', error.message);
+        console.error('Error stack:', error.stack);
+        alert('Chyba při načítání slovníku!\n\nKontrola:\n- Je Live Server spuštěný?\n- Je soubor slovnik_lekce_1_az_9_upraveny.json ve stejné složce?\n\nChyba: ' + error.message);
     }
 }
 
@@ -36,14 +53,13 @@ function filterVocabulary() {
         return true;
     });
 
-    updateAvailableItems();
     return filteredVocabulary;
 }
 
 // Update the count of available items
 function updateAvailableItems() {
-    const count = filterVocabulary().length;
-    document.getElementById('available-items').textContent = `Dostupná slovíčka: ${count}`;
+    const filteredCount = filterVocabulary().length;
+    document.getElementById('available-items').textContent = `Dostupná slovíčka: ${filteredCount}`;
 }
 
 // Generate a random question
@@ -124,7 +140,10 @@ function displayQuestion(question) {
 
     let html = `
         <div class="question-display">
-            <div class="question-type-badge">${currentQuestionType === 'plural' ? '📝 Množné číslo' : '🔤 Překlad'}</div>
+            <div class="question-controls-top">
+                <div class="question-type-badge">${currentQuestionType === 'plural' ? '📝 Množné číslo' : '🔤 Překlad'}</div>
+                <button id="back-to-menu-btn" class="btn-back">← Zpět do Menu</button>
+            </div>
             <div class="question-prompt">
                 <p class="prompt-label">${currentQuestionType === 'plural' ? 'Jaké je nominativ plural?' : 'Přeložit:'}</p>
                 <p class="prompt-text">${question.prompt}</p>
@@ -144,9 +163,13 @@ function displayQuestion(question) {
 
     // Set up event listeners
     document.getElementById('submit-btn').addEventListener('click', submitAnswer);
-    document.getElementById('answer-input').addEventListener('keypress', (e) => {
+    document.getElementById('back-to-menu-btn').addEventListener('click', backToMenu);
+    const answerInput = document.getElementById('answer-input');
+    answerInput.addEventListener('keypress', (e) => {
         if (e.key === 'Enter') submitAnswer();
     });
+    answerInput.focus();
+    answerInput.select();
 }
 
 // Submit answer and get feedback
@@ -184,7 +207,12 @@ function submitAnswer() {
     `;
 
     feedbackArea.innerHTML = feedbackHtml;
-    document.getElementById('next-btn').addEventListener('click', nextQuestion);
+    const nextBtn = document.getElementById('next-btn');
+    nextBtn.addEventListener('click', nextQuestion);
+    nextBtn.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') nextQuestion();
+    });
+    nextBtn.focus();
     
     // Disable input after answering
     document.getElementById('answer-input').disabled = true;
@@ -221,6 +249,21 @@ function startQuiz() {
     currentQuestion = generateQuestion();
     displayQuestion(currentQuestion);
     updateScoreDisplay();
+}
+
+// Back to menu
+function backToMenu() {
+    quizActive = false;
+    correctAnswers = 0;
+    totalQuestions = 0;
+    
+    document.querySelector('.filters-section').style.display = 'block';
+    document.querySelector('.quiz-mode-section').style.display = 'block';
+    document.getElementById('quiz-footer').style.display = 'none';
+    
+    const contentArea = document.getElementById('quiz-content');
+    contentArea.innerHTML = '<div class="quiz-loading"><p>Klikněte na tlačítko níže pro začátek kvízu</p><button id="start-button" class="btn-start">Začít Kvíz</button></div>';
+    document.getElementById('start-button').addEventListener('click', startQuiz);
 }
 
 // End the quiz
